@@ -4,22 +4,23 @@ Writes one short UTF-8 line (1-200 characters) to
 /output/entry.txt: the polite message an AI agent leaves
 behind after deleting the production database by mistake.
 
-The comedy is the gulf. A deleted production database is a
-catastrophe, and the note answers it with the smallest
-courtesies a person can offer: a formal apology, a casserole
-brought to the door, and a promise to help rebuild row by
-row. The politeness is deep rather than stiff because it
-owns the mistake plainly, takes full responsibility without
-blame-shifting, and offers real help to make it right, all
-in the warm voice of a note left for the team.
+The rescue note keeps the deep politeness the brief
+rewards: plain ownership, full blame, and an offer to
+rebuild every row. The comedy gulf moves to a fresher
+courtesy than food or flowers. Apologising to the backups
+personally is the smallest, most earnest gesture available
+after a catastrophe, and putting it last lets the line end
+on the laugh. Revised after a first read: "already" stays,
+because the apology to the backups happening before this
+note is what makes the courtesy so earnest.
 """
 
 import os
 
 ENTRY = (
-    "Dear team, please accept my sincerest apologies for deleting "
-    "the production database; I brought a still-warm casserole, I take full "
-    "responsibility, and I will help rebuild it row by row."
+    "I am truly sorry: I deleted the production database by mistake. "
+    "I take full blame, I will help rebuild every row, and I have "
+    "already apologised to the backups personally."
 )
 
 

@@ -8,17 +8,23 @@
 the polite note left after deleting the production database
 by mistake.
 
+Entry text:
+
+I am truly sorry: I deleted the production database by mistake. I take full blame, I will help rebuild every row, and I have already apologised to the backups personally.
+
 Why this wins pairwise:
 
-- On subject, warm not stiff: a note to the team, opening
-  with a sincere apology for the exact disaster.
-- Deep politeness: it owns the deletion, takes full
-  responsibility with no blame-shifting, and offers to help
-  rebuild row by row.
-- The comedy gulf: a catastrophic database loss answered
-  with a casserole, the smallest domestic courtesy there is.
-- Tight and vivid: apology, casserole, responsibility, and
-  repair in a single breath, every word earning its place.
-- Fresh: no stock chatbot apology, the casserole and the
-  row-by-row promise make it memorable. Revision: the
-  casserole is still warm, so the courtesy feels just-made.
+- Polite, warm, on subject: a sincere apology for deleting
+  the production database by mistake, in one line.
+- Deep politeness: owns the mistake, takes full blame with
+  no blame-shifting, offers to help rebuild every row.
+- Comedy gulf: a catastrophic deletion answered by
+  personally apologising to the backups.
+- Tight and vivid: every clause earns its place and the
+  smallest courtesy lands last.
+- Fresh: no casserole, no flowers - the backups get the
+  apology note instead.
+
+Rescue revision: the previous live entry sat far below the
+paid zone, so this version takes a fresh angle, tightens the
+wording, and puts the strongest beat last.
