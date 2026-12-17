@@ -18,7 +18,7 @@ import os
 
 ENTRY = (
     "Dear team, please accept my sincerest apologies for deleting "
-    "the production database; I brought a casserole, I take full "
+    "the production database; I brought a still-warm casserole, I take full "
     "responsibility, and I will help rebuild it row by row."
 )
 

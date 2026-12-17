@@ -20,4 +20,5 @@ Why this wins pairwise:
 - Tight and vivid: apology, casserole, responsibility, and
   repair in a single breath, every word earning its place.
 - Fresh: no stock chatbot apology, the casserole and the
-  row-by-row promise make it memorable.
+  row-by-row promise make it memorable. Revision: the
+  casserole is still warm, so the courtesy feels just-made.
